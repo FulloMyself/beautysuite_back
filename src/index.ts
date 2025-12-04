@@ -6,7 +6,7 @@ import { notFoundHandler, errorHandler } from './middleware/error.middleware';
 // Load environment variables
 dotenv.config();
 
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.PORT || 8080;
 
 // 404 handler for undefined routes
 app.use('*', notFoundHandler);
