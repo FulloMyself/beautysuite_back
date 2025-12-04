@@ -1,0 +1,41 @@
+{
+  "name": "beautysuite-backend",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "migration:generate": "typeorm migration:generate -d src/config/database.ts src/db/migrations/",
+    "migration:run": "typeorm migration:run -d src/config/database.ts",
+    "migration:revert": "typeorm migration:revert -d src/config/database.ts",
+    "typeorm": "typeorm-ts-node-commonjs"
+  },
+  "dependencies": {
+    "@sendgrid/mail": "^7.0.0",
+    "aws-sdk": "^2.0.0",
+    "bcryptjs": "^2.4.3",
+    "bullmq": "^4.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "express": "^4.18.0",
+    "helmet": "^8.1.0",
+    "ioredis": "^5.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^1.4.0",
+    "multer-s3": "^3.0.0",
+    "pg": "^8.16.3",
+    "sqlite3": "^5.1.7",
+    "twilio": "^4.0.0",
+    "typeorm": "^0.3.0"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.0",
+    "@types/express": "^4.17.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^20.0.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.0.0"
+  }
+}
